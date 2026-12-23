@@ -8,6 +8,8 @@ from rules import can_create, order_status
 LIMIT_CASES = [
     (6, 100, True),   # TC1
     (7, 100, False),  # TC2
+    (2, 100, True),   # TC5
+    (1, 100, False),  # TC6
 ]
 
 # order_status: (total_sar, expected result)
