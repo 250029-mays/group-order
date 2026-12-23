@@ -14,4 +14,10 @@ Group Order helps students order food together, checks the order rules for them,
 
 ## How to add a change
 
+1. Create your own branch from an issue and make your change there.
+
+2. Commit with a clear message, open a pull request and fill in the template.
+
+3. Ask a teammate to review it. She approves and merges it, because you never merge your own pull request.
+
 ## Team
