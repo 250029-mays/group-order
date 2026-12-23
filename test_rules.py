@@ -11,6 +11,8 @@ LIMIT_CASES = [
 
 # order_status: (total_sar, expected result)
 SPECIAL_CASES = [
+    (99, "on_hold"),  # TC3
+    (100, "ready"),   # TC4
 ]
 
 
