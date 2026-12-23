@@ -22,10 +22,10 @@ Group Order helps students order food together, checks the order rules for them,
 
 ## Team
 
-Our team is Mays and Joury:
+Our team is Mays and Aljory:
 
 - Mays Fahad Alsubaie (250029-mays)
 
-- Joury Hamdan Al-Ruwaili (alj-447)
+- Aljory Hamdan Alruwili (alj-447)
 
 The project has four roles: Product Owner, Software Developer, QA Tester and QA Engineer.
