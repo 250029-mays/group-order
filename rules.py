@@ -18,6 +18,6 @@ def can_create(people, total_sar):
 
 def order_status(total_sar):
     """Return "ready" if the total reaches the minimum, or "on_hold" if not."""
-    if total_sar > MIN_TOTAL_SAR:
+    if total_sar >= MIN_TOTAL_SAR:
         return "ready"
     return "on_hold"
