@@ -4,11 +4,17 @@
 from rules import can_create, order_status
 
 # can_create: (people, total_sar, expected result)
+# The limit is 6 people: 6 is allowed and 7 is not.
 LIMIT_CASES = [
+    (6, 100, True),   # TC1
+    (7, 100, False),  # TC2
 ]
 
 # order_status: (total_sar, expected result)
+# The minimum is 100 SAR: 99 is on hold and exactly 100 is ready.
 SPECIAL_CASES = [
+    (99, "on_hold"),  # TC3
+    (100, "ready"),   # TC4
 ]
 
 
