@@ -21,3 +21,9 @@ Group Order helps students order food together, checks the order rules for them,
 3. Ask a teammate to review it. She approves and merges it, because you never merge your own pull request.
 
 ## Team
+
+We are a team of two, and each of us has two roles.
+
+- Mays: Product Owner and Software Developer
+
+- Joury: QA Tester and QA Engineer
