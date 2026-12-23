@@ -22,8 +22,6 @@ Group Order helps students order food together, checks the order rules for them,
 
 ## Team
 
-We are a team of two, and each of us has two roles.
+Our team is Mays and Joury.
 
-- Mays: Product Owner and Software Developer
-
-- Joury: QA Tester and QA Engineer
+The project has four roles: Product Owner, Software Developer, QA Tester and QA Engineer.
