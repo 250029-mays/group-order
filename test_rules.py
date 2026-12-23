@@ -5,6 +5,8 @@ from rules import can_create, order_status
 
 # can_create: (people, total_sar, expected result)
 LIMIT_CASES = [
+    (6, 100, True),   # TC1
+    (7, 100, False),  # TC2
 ]
 
 # order_status: (total_sar, expected result)
