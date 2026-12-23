@@ -1,0 +1,25 @@
+# Tests for rules.py
+# Line format: (inputs, expected result),  # TC1
+
+from rules import can_create, order_status
+
+# can_create: (people, total_sar, expected result)
+LIMIT_CASES = [
+]
+
+# order_status: (total_sar, expected result)
+SPECIAL_CASES = [
+]
+
+
+def run(name, function, cases):
+    for case in cases:
+        inputs = case[:-1]
+        expected = case[-1]
+        actual = function(*inputs)
+        result = "PASS" if actual == expected else "FAIL"
+        print(result, name, inputs, "expected:", expected, "actual:", actual)
+
+
+run("can_create", can_create, LIMIT_CASES)
+run("order_status", order_status, SPECIAL_CASES)
